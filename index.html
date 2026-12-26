@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b14">
+  <meta name="description" content="NEURALIS AI — a live neural intelligence interface.">
+  <title>NEURALIS AI — Neural Intelligence Core</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+  </script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">N<span>✳</span></span><span>NEURALIS<span class="brand-light"> / AI</span><small>NEURAL INTELLIGENCE CORE</small></span></a>
+      <div class="top-status"><i class="status-dot"></i><span>SYSTEM ONLINE</span><span class="top-divider"></span><span id="clock">00:00:00</span></div>
+      <button class="icon-button" id="soundToggle" aria-label="Toggle interface sound">◖))</button>
+    </header>
+
+    <main>
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> COGNITIVE COMPUTING ENVIRONMENT</div>
+          <h1>THINK BEYOND<br><span>THE LIMITS.</span></h1>
+          <p class="hero-desc">An adaptive intelligence interface. Observe the network, submit a command, and watch the core process information in real time.</p>
+          <div class="hero-meta"><span><b class="live-pulse"></b> NEURAL CORE ACTIVE</span><span>BUILD 01.26.12</span></div>
+        </div>
+        <div class="core-panel">
+          <div class="panel-top"><span>01 / NEURAL CORE</span><span class="panel-live">LIVE VISUALIZATION</span></div>
+          <div id="brain-stage" aria-label="Interactive 3D neural network visualization">
+            <div class="stage-grid"></div><div class="stage-ring ring-one"></div><div class="stage-ring ring-two"></div>
+            <div class="stage-label label-top">SYNAPTIC FIELD <b>ACTIVE</b></div>
+            <div class="stage-label label-bottom">3D PARTICLE NETWORK <b id="nodeCount">-- NODES</b></div>
+            <div class="loading-core" id="loadingCore"><span></span> INITIALIZING NEURAL FIELD</div>
+          </div>
+          <div class="core-footer"><span>NEURAL ACTIVITY</span><div class="activity-bars" id="activityBars"></div><strong id="activityValue">78.4%</strong></div>
+        </div>
+      </section>
+
+      <section class="metrics">
+        <div class="metric"><span>CORE TEMPERATURE</span><strong id="metricTemp">32.8<span>°C</span></strong><small>NOMINAL RANGE</small></div>
+        <div class="metric"><span>NETWORK NODES</span><strong id="metricNodes">1,248</strong><small>SIMULATED PARTICLES</small></div>
+        <div class="metric"><span>PROCESSING STATE</span><strong class="metric-state" id="metricState">STANDBY</strong><small>AWAITING INPUT</small></div>
+        <div class="metric"><span>UPTIME</span><strong id="uptime">00:00:00</strong><small>SESSION DURATION</small></div>
+      </section>
+
+      <section class="work-grid">
+        <div class="command-panel panel">
+          <div class="section-heading"><div><span class="section-index">02</span><h2>COMMAND INTERFACE</h2></div><span class="tiny-tag">INPUT TERMINAL</span></div>
+          <label for="commandInput" class="input-label">ENTER YOUR COMMAND OR QUESTION</label>
+          <textarea id="commandInput" rows="4" placeholder="Ask NEURALIS to analyze, explain, plan, or solve..."></textarea>
+          <div class="command-bottom"><span class="input-hint"><i></i> TEXT INPUT READY</span><div class="command-actions"><button class="mic-button" id="micButton" title="Voice input" aria-label="Voice input">⌁</button><button class="run-button" id="runButton"><span>INITIATE THINKING</span><b>↗</b></button></div></div>
+          <div class="quick-prompts"><span>QUICK PROMPTS</span><button data-prompt="Explain how neural networks learn from data.">NEURAL NETWORKS</button><button data-prompt="Create a clear step-by-step project plan for a new idea.">PROJECT PLAN</button><button data-prompt="Analyze this problem and suggest practical solutions.">ANALYSIS</button></div>
+        </div>
+
+        <div class="process-panel panel">
+          <div class="section-heading"><div><span class="section-index">03</span><h2>THINKING SEQUENCE</h2></div><span class="tiny-tag" id="sequenceStatus">STANDBY</span></div>
+          <div class="process-list">
+            <div class="process-step" data-step="0"><span class="step-icon">01</span><div><b>INPUT RECEIVED</b><small>Command acquisition</small></div><em>WAITING</em></div>
+            <div class="process-step" data-step="1"><span class="step-icon">02</span><div><b>ANALYZING DATA</b><small>Context interpretation</small></div><em>WAITING</em></div>
+            <div class="process-step" data-step="2"><span class="step-icon">03</span><div><b>NEURAL CONNECTION</b><small>Pattern association</small></div><em>WAITING</em></div>
+            <div class="process-step" data-step="3"><span class="step-icon">04</span><div><b>PROCESSING SOLUTIONS</b><small>Reasoning simulation</small></div><em>WAITING</em></div>
+            <div class="process-step" data-step="4"><span class="step-icon">05</span><div><b>GENERATING RESULT</b><small>Response synthesis</small></div><em>WAITING</em></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="output-panel panel">
+        <div class="section-heading"><div><span class="section-index">04</span><h2>INTELLIGENCE OUTPUT</h2></div><span class="tiny-tag" id="outputTag">NO ACTIVE RESPONSE</span></div>
+        <div class="output-content" id="outputContent"><div class="output-symbol">N<span>✳</span></div><div><b>AWAITING COMMAND</b><p>Your results and analysis will appear here after a command is submitted.</p></div></div>
+      </section>
+    </main>
+    <footer><span>NEURALIS AI <b>·</b> EXPERIMENTAL INTERFACE</span><span>VISUAL PROCESS SIMULATION <b>·</b> AI API NOT CONNECTED</span></footer>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
